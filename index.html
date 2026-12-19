@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>IDC E-learning</title>
+  <script>
+    try {
+      if (localStorage.getItem('idc-theme') === 'dark') document.documentElement.dataset.theme = 'dark'
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script src="icons.js" defer></script>
+  <script src="data.js" defer></script>
+  <script src="learning.js" defer></script>
+  <script src="people.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg id="icons" aria-hidden="true" width="0" height="0" style="position:absolute"></svg>
+  <aside>
+    <a class="brand" href="#home"><b>IDC</b> E-learning</a>
+    <div id="roleName" class="eyebrow"></div>
+    <nav aria-label="Điều hướng chính"></nav>
+    <button class="help" data-act="help"><svg><use href="#CircleHelp"/></svg>Trợ giúp</button>
+  </aside>
+  <header>
+    <a class="brand" href="#home"><b>IDC</b> E-learning</a>
+    <div class="context"></div>
+    <div class="tools">
+      <button id="find" data-act="search" aria-label="Tìm kiếm" aria-haspopup="dialog"><svg><use href="#Search"/></svg><span>Tìm kiếm</span><kbd>Ctrl K</kbd></button>
+      <button id="theme" data-act="theme"></button>
+      <div class="account"><button id="profile" data-act="profile" title="Hồ sơ cá nhân"></button>
+        <button id="switch" data-act="roles" title="Đổi vai trò" aria-label="Đổi vai trò" aria-haspopup="dialog"><svg><use href="#ChevronDown"/></svg></button></div>
+    </div>
+  </header>
+  <main id="main"></main>
+  <dialog aria-labelledby="dialogTitle"></dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>
