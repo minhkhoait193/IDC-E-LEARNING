@@ -1,0 +1,31 @@
+# Design mockups, previews, and raw art sources (not needed for Vercel deploy)
+Mockup/
+Xem truoc/
+*.zip
+
+# Internal review notes
+Ra-soat-giao-dien-*.md
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Vercel & dependencies
+.vercel/
+node_modules/
+dist/
+build/
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -6,23 +6,45 @@
   <title>IDC E-learning</title>
   <script>
     try {
+      if(localStorage.getItem('idc-rail')==='compact')document.documentElement.classList.add('compact')
       if (localStorage.getItem('idc-theme') === 'dark') document.documentElement.dataset.theme = 'dark'
     } catch {}
   </script>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="classroom.css">
+  <link rel="stylesheet" href="pilot.css">
+  <link rel="stylesheet" href="cohorts.css">
   <script src="icons.js" defer></script>
   <script src="data.js" defer></script>
   <script src="learning.js" defer></script>
   <script src="people.js" defer></script>
+  <script src="classroom.js" defer></script>
+  <script src="ordering.js" defer></script>
+  <script src="auth.js" defer></script>
+  <script src="pilot.js" defer></script>
+  <script src="office.js" defer></script>
+  <script src="registrar.js" defer></script>
+  <script src="roster-excel.js" defer></script>
+  <script src="cohorts.js" defer></script>
+  <script src="class-editor.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
   <svg id="icons" aria-hidden="true" width="0" height="0" style="position:absolute"></svg>
   <aside>
-    <a class="brand" href="#home"><b>IDC</b> E-learning</a>
+    <div class="rail-top">
+      <a class="brand" href="#home"><b>IDC</b> E-learning</a>
+      <button id="collapse" data-act="collapse" aria-label="Thu gọn thanh bên">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="2" y="3" width="20" height="18" rx="3"/>
+          <path d="M9 3v18"/>
+          <path class="rail-arrow" d="m17 9-3 3 3 3"/>
+        </svg>
+      </button>
+    </div>
     <div id="roleName" class="eyebrow"></div>
     <nav aria-label="Điều hướng chính"></nav>
-    <button class="help" data-act="help"><svg><use href="#CircleHelp"/></svg>Trợ giúp</button>
+    <button title="Trợ giúp" aria-label="Trợ giúp" class="help" data-act="help"><svg><use href="#CircleHelp"/></svg>Trợ giúp</button>
   </aside>
   <header>
     <a class="brand" href="#home"><b>IDC</b> E-learning</a>
@@ -31,7 +53,7 @@
       <button id="find" data-act="search" aria-label="Tìm kiếm" aria-haspopup="dialog"><svg><use href="#Search"/></svg><span>Tìm kiếm</span><kbd>Ctrl K</kbd></button>
       <button id="theme" data-act="theme"></button>
       <div class="account"><button id="profile" data-act="profile" title="Hồ sơ cá nhân"></button>
-        <button id="switch" data-act="roles" title="Đổi vai trò" aria-label="Đổi vai trò" aria-haspopup="dialog"><svg><use href="#ChevronDown"/></svg></button></div>
+        <button id="switch" data-act="roles" title="Tài khoản và vai trò" aria-label="Tài khoản và vai trò" aria-haspopup="dialog"><svg><use href="#ChevronDown"/></svg></button></div>
     </div>
   </header>
   <main id="main"></main>

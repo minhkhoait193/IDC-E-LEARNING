@@ -1,0 +1,160 @@
+/* Trang đăng nhập và các màn hỗ trợ pilot */
+body.public{padding-left:0}
+.public aside,.public header .context,.public #find,.public .account{display:none}
+.public header{height:68px}
+.public header .brand{display:flex;margin:0}
+.public main{padding-bottom:40px}
+.public main:has(.auth-grid){max-width:1216px;padding-top:clamp(24px,5vh,62px)}
+.auth-grid{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,1fr);border:1px solid var(--edge);background:var(--card);border-radius:14px;overflow:hidden}
+.auth-art{margin:0;background:#050a21 url("assets/art/login.webp") 42% 36% / cover no-repeat;min-height:570px}
+.auth-content{align-self:center;min-width:0;padding:clamp(26px,4.2vw,63px)}
+.auth-content h1{margin:0}
+.auth-intro{margin:9px 0 24px;max-width:34ch}
+.auth-content .back{margin-bottom:16px}
+.auth-content form{margin-top:0;gap:14px}
+.auth-content label,.password-field label{font-size:14px}
+.auth-content input{width:100%;min-height:45px}
+.password-field{display:grid;gap:8px}
+.password-field>div{position:relative}
+.password-field input{padding-right:46px}
+.password-field button{position:absolute;right:1px;top:1px;bottom:1px;width:44px;justify-content:center;color:var(--muted);border-radius:9px}
+.password-field button:hover{color:var(--text);background:var(--soft)}
+.password-field button svg{width:17px;height:17px}
+.form-links{display:flex;justify-content:flex-end}
+.auth-content .auth-submit{justify-self:stretch;min-height:45px}
+.auth-help{margin-top:23px}
+.form-note{margin:0;font-size:.875rem;padding:11px 13px;border-radius:8px;line-height:1.45}
+.auth-notice{margin-bottom:16px}
+.form-note.success{background:var(--mint);color:var(--green)}
+.form-note.urgent{background:var(--pink);color:var(--accent)}
+.demo-access{margin-top:24px;padding-top:20px;border-top:1px solid var(--edge)}
+.demo-access h2{font-size:1rem}
+.demo-access p{margin:7px 0 12px;font-size:.875rem}
+.demo-access .secondary{font-size:.875rem;padding:8px 12px;min-height:38px}
+.demo-mail{display:flex;align-items:start;gap:11px;border:1px solid var(--edge);border-radius:10px;padding:13px;margin-bottom:20px;background:var(--soft)}
+.demo-mail small{overflow-wrap:anywhere}
+.demo-mail code{display:block;color:var(--text);font-weight:700;font-size:1.35rem;letter-spacing:.15em;margin-top:8px}
+.verification-code{font-variant-numeric:tabular-nums;letter-spacing:.15em}
+.demo-switch{margin-top:13px;padding-top:8px;border-top:1px solid var(--edge)}
+.demo-switch h3{margin:9px 0 0;font-size:.875rem;color:var(--muted)}
+.account-menu [data-act=logout]{color:var(--accent)}
+.account-facts{display:grid;gap:10px;margin:12px 0}
+.account-facts div{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.account-facts dt{color:var(--muted)}
+.account-facts dd{margin:0;font-weight:650;overflow-wrap:anywhere}
+.account-list>.row{flex-wrap:wrap}
+.account-list .avatar{flex:none}
+.account-list>.row .grow{min-width:130px}
+.directory .row{gap:14px;padding-block:15px}
+.directory .record-summary{width:185px;font-size:14px}
+.directory .badge{justify-content:center;min-width:134px}
+.account-access{overflow-wrap:anywhere;flex-wrap:wrap}
+.account-access .grow{min-width:130px}
+.profile-controls{margin-top:18px;border-top:1px solid var(--edge);padding-top:15px}
+.profile-controls .secondary{padding-inline:13px}
+.bio .inline.identity .grow,.directory .grow{overflow-wrap:anywhere}
+.bio .figures{grid-template-columns:repeat(3,minmax(0,1fr))}
+.bio .figures b{font-size:20px}
+.office-path .row,.fee-panel .row{padding-block:12px;font-size:14px}
+.office-path .badge{font-size:12px;padding:4px 9px}
+.program-progress{margin:17px 0;font-size:14px;font-weight:600}
+.program-progress b{color:var(--accent);font-size:16px}
+.program-progress progress{height:7px;margin-top:8px;border-radius:12px;background:var(--edge)}
+.program-progress progress::-webkit-progress-bar{background:var(--edge)}
+.program-progress progress::-webkit-progress-value{background:var(--red)}
+.fee-panel .section,.office-path .section{margin-bottom:10px}
+.fee-panel .prose{font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.fee-check{display:flex;align-items:center;gap:12px;cursor:pointer}
+.fee-check input{height:19px;width:19px;accent-color:var(--red);margin:0}
+.new-person{margin-top:18px}
+.learner-filters{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:12px}
+.learner-filters .filterbox{max-width:none}
+.learner-filters select{width:100%;text-overflow:ellipsis}
+.filter-count{margin-top:18px;padding-bottom:12px;border-bottom:1px solid var(--edge);font-size:15px}
+.learner-pager{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:9px;padding:12px 0 4px;border-top:1px solid var(--edge);font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.learner-pager .inline{gap:6px}
+.learner-pager label{display:flex;grid-template-columns:none;align-items:center;gap:6px;white-space:nowrap;font-size:13px;font-weight:500}
+.learner-pager select,.class-editor .learner-pager select{width:auto;padding:5px 8px;font-size:13px}
+.learner-pager button{padding:6px}
+.learner-pager button svg{width:16px;height:16px}
+.member-filter{min-width:0}
+.study-management{margin-top:16px;display:grid;gap:8px;padding:12px;background:var(--soft);border-radius:9px;font-size:14px}
+.study-management-row{display:flex;align-items:flex-start;flex-wrap:wrap;gap:6px 10px}
+.study-management small{margin:0}
+#teacherPassword input{width:100%}
+.study-states{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}
+.study-state.badge,.directory .study-state.badge{min-width:0;gap:5px;padding:4px 8px;font-size:12px}
+.study-state svg{width:14px;height:14px}
+.study-action.secondary{background:var(--cream);color:var(--amber);border:1px solid color-mix(in srgb,var(--amber) 25%,transparent)}
+.study-action.secondary:hover{background:color-mix(in srgb,var(--cream) 85%,var(--amber))}
+.panel .study-action.secondary{min-height:36px;padding:7px 10px;font-size:13px}
+.paused-classes{margin-top:20px}
+.paused-classes .section{margin-bottom:6px}
+.paused-classes .row{font-size:15px}
+.roster-tools button{font-size:14px}
+dialog:has(.office-history,#rosterImport){width:min(620px,94vw)}
+.office-history article{border-top:1px solid var(--edge);padding-top:15px;margin-top:15px;overflow-wrap:anywhere}
+.office-history article .link{display:block;width:fit-content;margin-top:3px}
+.office-history ul{padding-left:19px;margin:8px 0;font-size:14px}
+#movement,#movement label,#rosterImport{grid-template-columns:minmax(0,1fr)}
+#movement select,#movement textarea{width:100%}
+#rosterImport{display:grid;gap:13px}
+#rosterImport p,#rosterImport small,#rosterImport .primary{margin:0}
+#rosterImport .inline{justify-content:flex-end}
+#rosterImport .drop{gap:6px}
+#rosterPreview{font-size:15px;overflow-wrap:anywhere}
+.import-lines{max-height:32vh;overflow:auto;margin-top:12px;border-block:1px solid var(--edge)}
+.import-lines .row{padding:12px 0;font-size:14px}
+@media(max-width:1000px){
+ .learner-filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .learner-filters .filterbox{grid-column:1/-1}
+}
+@media(max-width:600px){
+ .roster-tools{display:grid;width:100%;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .roster-tools button{padding:10px 4px;gap:5px}
+ .roster-tools .primary{grid-column:2;grid-row:1}
+ .learner-filters{grid-template-columns:minmax(0,1fr);gap:8px}
+ .import-lines .row{align-items:start}
+}
+dialog:has(#editProgress){width:min(630px,95vw)}
+.office-subject{display:grid;grid-template-columns:minmax(0,1fr) 158px 86px;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--edge)}
+.office-subject input,.office-subject select{padding:9px;font-size:14px}
+.office-subject strong{font-size:14px}
+#personEditor input,#personEditor select,#editFees textarea,#assignTeacher select,#enrollStudent select{width:100%}
+#personEditor label,#assignTeacher label,#enrollStudent label{grid-template-columns:minmax(0,1fr)}
+#personEditor,#editProgress{gap:14px}
+#personEditor .primary,#editProgress .primary{margin-top:0}
+.support-topics details p,.support-topics details .link{margin:0 0 15px 0}
+.support-topics summary{min-height:50px}
+.support-topics p{font-size:.9375rem}
+.access-message{max-width:550px}
+.access-message p{margin-block:14px 20px}
+.submission-demo{margin-top:6px;padding-top:4px;border-top:1px solid var(--edge)}
+.submission-demo summary{padding:9px 0;font-size:.875rem;color:var(--muted);width:fit-content}
+.submission-demo label{margin:0 0 8px}
+.submission-state{margin-top:12px}
+@media(max-width:900px){
+ .public main:has(.auth-grid){max-width:680px}
+ .auth-grid{grid-template-columns:minmax(0,1fr)}
+ .auth-art{display:none}
+}
+@media(max-width:600px){
+ .public header{height:64px}
+ .public main:has(.auth-grid){padding:17px 14px 32px}
+ .auth-content{padding:24px 19px}
+ .auth-intro{margin-bottom:18px}
+ .auth-content .demo-access{margin-top:19px;padding-top:15px}
+ .account-list>.row .grow{min-width:110px}
+}
+@media(max-width:760px){
+ .directory .row{display:grid;grid-template-columns:36px minmax(0,1fr) 18px;gap:8px 11px}
+ .directory .row .grow{min-width:0}
+ .directory .row .avatar{align-self:start}
+ .directory .record-summary{grid-column:2;width:auto;font-size:13px}
+ .directory .row .badge{grid-column:2;min-width:0}
+ .directory .row>svg{grid-column:3;grid-row:1}
+ .office-subject{grid-template-columns:minmax(0,1fr) 80px}
+ .office-subject strong{grid-column:1/-1}
+ .office-subject select{width:100%}
+}
+
